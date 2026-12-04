@@ -5,7 +5,7 @@ Writes one line to /output/entry.txt: the honest review a cat would
 give its human.
 """
 
-TEXT = "Two stars. The food arrives late, the doors stay shut, and my bed — the warm laptop — keeps typing back."
+TEXT = "Two stars. Food late, doors shut, laptop bed keeps typing back — and the 3am zoomies get blamed on me."
 
 
 def main() -> None:
